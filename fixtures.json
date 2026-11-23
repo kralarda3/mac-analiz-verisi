@@ -1,70 +1,7 @@
 {
-  "updated_at": "2026-11-16T15:20:57.895408Z",
-  "match_count": 48,
+  "updated_at": "2026-11-23T17:46:07.523245Z",
+  "match_count": 69,
   "matches": [
-    {
-      "id": "PL-560643",
-      "competition": "Premier League",
-      "home": "Manchester City FC",
-      "away": "Fulham FC",
-      "date_iso": "2026-11-21T12:30:00Z"
-    },
-    {
-      "id": "PL-560642",
-      "competition": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Leeds United FC",
-      "date_iso": "2026-11-21T15:00:00Z"
-    },
-    {
-      "id": "PL-560644",
-      "competition": "Premier League",
-      "home": "Aston Villa FC",
-      "away": "Sunderland AFC",
-      "date_iso": "2026-11-21T15:00:00Z"
-    },
-    {
-      "id": "PL-560647",
-      "competition": "Premier League",
-      "home": "AFC Bournemouth",
-      "away": "Nottingham Forest FC",
-      "date_iso": "2026-11-21T15:00:00Z"
-    },
-    {
-      "id": "PL-560648",
-      "competition": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "Ipswich Town FC",
-      "date_iso": "2026-11-21T15:00:00Z"
-    },
-    {
-      "id": "PL-560650",
-      "competition": "Premier League",
-      "home": "Coventry City FC",
-      "away": "Crystal Palace FC",
-      "date_iso": "2026-11-21T15:00:00Z"
-    },
-    {
-      "id": "PL-560651",
-      "competition": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Arsenal FC",
-      "date_iso": "2026-11-21T17:30:00Z"
-    },
-    {
-      "id": "PL-560646",
-      "competition": "Premier League",
-      "home": "Hull City AFC",
-      "away": "Brighton & Hove Albion FC",
-      "date_iso": "2026-11-22T14:00:00Z"
-    },
-    {
-      "id": "PL-560645",
-      "competition": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Manchester United FC",
-      "date_iso": "2026-11-22T16:30:00Z"
-    },
     {
       "id": "PL-560649",
       "competition": "Premier League",
@@ -73,67 +10,74 @@
       "date_iso": "2026-11-23T20:00:00Z"
     },
     {
-      "id": "PD-564748",
-      "competition": "Primera Division",
-      "home": "Athletic Club",
-      "away": "RCD Espanyol de Barcelona",
-      "date_iso": "2026-11-20T20:00:00Z"
+      "id": "PL-560658",
+      "competition": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Chelsea FC",
+      "date_iso": "2026-11-27T20:00:00Z"
     },
     {
-      "id": "PD-564755",
-      "competition": "Primera Division",
-      "home": "Deportivo Alavés",
-      "away": "RC Deportivo La Coruña",
-      "date_iso": "2026-11-21T13:00:00Z"
+      "id": "PL-560652",
+      "competition": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Coventry City FC",
+      "date_iso": "2026-11-28T15:00:00Z"
     },
     {
-      "id": "PD-564751",
-      "competition": "Primera Division",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "Valencia CF",
-      "date_iso": "2026-11-21T15:15:00Z"
+      "id": "PL-560655",
+      "competition": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Brentford FC",
+      "date_iso": "2026-11-28T15:00:00Z"
     },
     {
-      "id": "PD-564756",
-      "competition": "Primera Division",
-      "home": "Sevilla FC",
-      "away": "Real Betis Balompié",
-      "date_iso": "2026-11-21T17:30:00Z"
+      "id": "PL-560653",
+      "competition": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Aston Villa FC",
+      "date_iso": "2026-11-28T17:30:00Z"
     },
     {
-      "id": "PD-564754",
-      "competition": "Primera Division",
-      "home": "Real Madrid CF",
-      "away": "RC Celta de Vigo",
-      "date_iso": "2026-11-21T20:00:00Z"
+      "id": "PL-560656",
+      "competition": "Premier League",
+      "home": "Everton FC",
+      "away": "Liverpool FC",
+      "date_iso": "2026-11-29T12:00:00Z"
     },
     {
-      "id": "PD-564749",
-      "competition": "Primera Division",
-      "home": "FC Barcelona",
-      "away": "Villarreal CF",
-      "date_iso": "2026-11-22T13:00:00Z"
+      "id": "PL-560657",
+      "competition": "Premier League",
+      "home": "Fulham FC",
+      "away": "AFC Bournemouth",
+      "date_iso": "2026-11-29T14:05:00Z"
     },
     {
-      "id": "PD-564750",
-      "competition": "Primera Division",
-      "home": "Real Racing Club de Santander",
-      "away": "Real Sociedad de Fútbol",
-      "date_iso": "2026-11-22T15:15:00Z"
+      "id": "PL-560659",
+      "competition": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Newcastle United FC",
+      "date_iso": "2026-11-29T14:05:00Z"
     },
     {
-      "id": "PD-564752",
-      "competition": "Primera Division",
-      "home": "CA Osasuna",
-      "away": "Málaga CF",
-      "date_iso": "2026-11-22T17:30:00Z"
+      "id": "PL-560660",
+      "competition": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Tottenham Hotspur FC",
+      "date_iso": "2026-11-29T14:05:00Z"
     },
     {
-      "id": "PD-564753",
-      "competition": "Primera Division",
-      "home": "Getafe CF",
-      "away": "Club Atlético de Madrid",
-      "date_iso": "2026-11-22T20:00:00Z"
+      "id": "PL-560661",
+      "competition": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Hull City AFC",
+      "date_iso": "2026-11-29T14:05:00Z"
+    },
+    {
+      "id": "PL-560654",
+      "competition": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Manchester City FC",
+      "date_iso": "2026-11-29T16:30:00Z"
     },
     {
       "id": "PD-564757",
@@ -143,67 +87,74 @@
       "date_iso": "2026-11-23T20:00:00Z"
     },
     {
-      "id": "SA-558525",
-      "competition": "Serie A",
-      "home": "Como 1907",
-      "away": "Cagliari Calcio",
-      "date_iso": "2026-11-21T14:00:00Z"
+      "id": "PD-564765",
+      "competition": "Primera Division",
+      "home": "Levante UD",
+      "away": "Real Racing Club de Santander",
+      "date_iso": "2026-11-27T20:00:00Z"
     },
     {
-      "id": "SA-558528",
-      "competition": "Serie A",
-      "home": "SS Lazio",
-      "away": "US Lecce",
-      "date_iso": "2026-11-21T14:00:00Z"
+      "id": "PD-564760",
+      "competition": "Primera Division",
+      "home": "Real Betis Balompié",
+      "away": "Rayo Vallecano de Madrid",
+      "date_iso": "2026-11-28T13:00:00Z"
     },
     {
-      "id": "SA-558526",
-      "competition": "Serie A",
-      "home": "Parma Calcio 1913",
-      "away": "AS Roma",
-      "date_iso": "2026-11-21T17:00:00Z"
+      "id": "PD-564767",
+      "competition": "Primera Division",
+      "home": "Málaga CF",
+      "away": "Athletic Club",
+      "date_iso": "2026-11-28T15:15:00Z"
     },
     {
-      "id": "SA-558527",
-      "competition": "Serie A",
-      "home": "SSC Napoli",
-      "away": "Torino FC",
-      "date_iso": "2026-11-21T19:45:00Z"
+      "id": "PD-564759",
+      "competition": "Primera Division",
+      "home": "Elche CF",
+      "away": "Club Atlético de Madrid",
+      "date_iso": "2026-11-28T17:30:00Z"
     },
     {
-      "id": "SA-558521",
-      "competition": "Serie A",
-      "home": "Juventus FC",
-      "away": "Venezia FC",
-      "date_iso": "2026-11-22T11:30:00Z"
+      "id": "PD-564762",
+      "competition": "Primera Division",
+      "home": "Real Madrid CF",
+      "away": "Deportivo Alavés",
+      "date_iso": "2026-11-28T20:00:00Z"
     },
     {
-      "id": "SA-558522",
-      "competition": "Serie A",
-      "home": "Bologna FC 1909",
-      "away": "Udinese Calcio",
-      "date_iso": "2026-11-22T14:00:00Z"
+      "id": "PD-564761",
+      "competition": "Primera Division",
+      "home": "Valencia CF",
+      "away": "CA Osasuna",
+      "date_iso": "2026-11-29T13:00:00Z"
     },
     {
-      "id": "SA-558524",
-      "competition": "Serie A",
-      "home": "US Sassuolo Calcio",
-      "away": "Genoa CFC",
-      "date_iso": "2026-11-22T14:00:00Z"
+      "id": "PD-564766",
+      "competition": "Primera Division",
+      "home": "RC Deportivo La Coruña",
+      "away": "FC Barcelona",
+      "date_iso": "2026-11-29T15:15:00Z"
     },
     {
-      "id": "SA-558523",
-      "competition": "Serie A",
-      "home": "AC Milan",
-      "away": "Frosinone Calcio",
-      "date_iso": "2026-11-22T17:00:00Z"
+      "id": "PD-564758",
+      "competition": "Primera Division",
+      "home": "RC Celta de Vigo",
+      "away": "Villarreal CF",
+      "date_iso": "2026-11-29T17:30:00Z"
     },
     {
-      "id": "SA-558520",
-      "competition": "Serie A",
-      "home": "Atalanta BC",
-      "away": "FC Internazionale Milano",
-      "date_iso": "2026-11-22T19:45:00Z"
+      "id": "PD-564764",
+      "competition": "Primera Division",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Sevilla FC",
+      "date_iso": "2026-11-29T20:00:00Z"
+    },
+    {
+      "id": "PD-564763",
+      "competition": "Primera Division",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Getafe CF",
+      "date_iso": "2026-11-30T20:00:00Z"
     },
     {
       "id": "SA-558519",
@@ -213,130 +164,326 @@
       "date_iso": "2026-11-23T19:45:00Z"
     },
     {
-      "id": "BL1-565859",
-      "competition": "Bundesliga",
-      "home": "FC Bayern München",
-      "away": "1. FC Köln",
-      "date_iso": "2026-11-20T19:30:00Z"
+      "id": "SA-558515",
+      "competition": "Serie A",
+      "home": "Venezia FC",
+      "away": "Bologna FC 1909",
+      "date_iso": "2026-11-27T19:45:00Z"
     },
     {
-      "id": "BL1-565857",
-      "competition": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "SC Paderborn 07",
-      "date_iso": "2026-11-21T14:30:00Z"
+      "id": "SA-558513",
+      "competition": "Serie A",
+      "home": "Frosinone Calcio",
+      "away": "Parma Calcio 1913",
+      "date_iso": "2026-11-28T14:00:00Z"
     },
     {
-      "id": "BL1-565858",
-      "competition": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "RB Leipzig",
-      "date_iso": "2026-11-21T14:30:00Z"
+      "id": "SA-558514",
+      "competition": "Serie A",
+      "home": "Torino FC",
+      "away": "SS Lazio",
+      "date_iso": "2026-11-28T17:00:00Z"
     },
     {
-      "id": "BL1-565860",
-      "competition": "Bundesliga",
-      "home": "SV 07 Elversberg",
-      "away": "SC Freiburg",
-      "date_iso": "2026-11-21T14:30:00Z"
+      "id": "SA-558518",
+      "competition": "Serie A",
+      "home": "FC Internazionale Milano",
+      "away": "Genoa CFC",
+      "date_iso": "2026-11-28T19:45:00Z"
     },
     {
-      "id": "BL1-565862",
-      "competition": "Bundesliga",
-      "home": "Borussia Mönchengladbach",
-      "away": "Borussia Dortmund",
-      "date_iso": "2026-11-21T14:30:00Z"
+      "id": "SA-558517",
+      "competition": "Serie A",
+      "home": "Udinese Calcio",
+      "away": "ACF Fiorentina",
+      "date_iso": "2026-11-29T11:30:00Z"
     },
     {
-      "id": "BL1-565865",
-      "competition": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "TSG 1899 Hoffenheim",
-      "date_iso": "2026-11-21T14:30:00Z"
+      "id": "SA-558509",
+      "competition": "Serie A",
+      "home": "US Sassuolo Calcio",
+      "away": "SSC Napoli",
+      "date_iso": "2026-11-29T14:00:00Z"
     },
     {
-      "id": "BL1-565861",
-      "competition": "Bundesliga",
-      "home": "FC Schalke 04",
-      "away": "VfB Stuttgart",
-      "date_iso": "2026-11-21T17:30:00Z"
+      "id": "SA-558512",
+      "competition": "Serie A",
+      "home": "AS Roma",
+      "away": "AC Monza",
+      "date_iso": "2026-11-29T17:00:00Z"
     },
     {
-      "id": "BL1-565864",
-      "competition": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "1. FSV Mainz 05",
-      "date_iso": "2026-11-22T14:30:00Z"
+      "id": "SA-558511",
+      "competition": "Serie A",
+      "home": "Como 1907",
+      "away": "Juventus FC",
+      "date_iso": "2026-11-29T19:45:00Z"
     },
     {
-      "id": "BL1-565863",
+      "id": "SA-558516",
+      "competition": "Serie A",
+      "home": "US Lecce",
+      "away": "Atalanta BC",
+      "date_iso": "2026-11-30T17:30:00Z"
+    },
+    {
+      "id": "SA-558510",
+      "competition": "Serie A",
+      "home": "Cagliari Calcio",
+      "away": "AC Milan",
+      "date_iso": "2026-11-30T19:45:00Z"
+    },
+    {
+      "id": "BL1-565869",
       "competition": "Bundesliga",
       "home": "SV Werder Bremen",
-      "away": "Hamburger SV",
-      "date_iso": "2026-11-22T16:30:00Z"
+      "away": "Borussia Mönchengladbach",
+      "date_iso": "2026-11-27T19:30:00Z"
     },
     {
-      "id": "FL1-559622",
+      "id": "BL1-565866",
+      "competition": "Bundesliga",
+      "home": "1. FC Köln",
+      "away": "SV 07 Elversberg",
+      "date_iso": "2026-11-28T14:30:00Z"
+    },
+    {
+      "id": "BL1-565867",
+      "competition": "Bundesliga",
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Union Berlin",
+      "date_iso": "2026-11-28T14:30:00Z"
+    },
+    {
+      "id": "BL1-565868",
+      "competition": "Bundesliga",
+      "home": "SC Paderborn 07",
+      "away": "FC Schalke 04",
+      "date_iso": "2026-11-28T14:30:00Z"
+    },
+    {
+      "id": "BL1-565874",
+      "competition": "Bundesliga",
+      "home": "Hamburger SV",
+      "away": "FC Bayern München",
+      "date_iso": "2026-11-28T14:30:00Z"
+    },
+    {
+      "id": "BL1-565870",
+      "competition": "Bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "Eintracht Frankfurt",
+      "date_iso": "2026-11-28T17:30:00Z"
+    },
+    {
+      "id": "BL1-565873",
+      "competition": "Bundesliga",
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "date_iso": "2026-11-29T14:30:00Z"
+    },
+    {
+      "id": "BL1-565871",
+      "competition": "Bundesliga",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "FC Augsburg",
+      "date_iso": "2026-11-29T16:30:00Z"
+    },
+    {
+      "id": "BL1-565872",
+      "competition": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "Bayer 04 Leverkusen",
+      "date_iso": "2026-11-29T18:30:00Z"
+    },
+    {
+      "id": "FL1-559616",
       "competition": "Ligue 1",
-      "home": "ES Troyes AC",
-      "away": "Le Havre AC",
-      "date_iso": "2026-11-20T19:45:00Z"
+      "home": "Stade Brestois 29",
+      "away": "Paris FC",
+      "date_iso": "2026-11-27T19:45:00Z"
     },
     {
-      "id": "FL1-559628",
+      "id": "FL1-559612",
+      "competition": "Ligue 1",
+      "home": "Angers SCO",
+      "away": "Racing Club de Lens",
+      "date_iso": "2026-11-28T16:15:00Z"
+    },
+    {
+      "id": "FL1-559617",
+      "competition": "Ligue 1",
+      "home": "Le Mans FC",
+      "away": "Lille OSC",
+      "date_iso": "2026-11-28T19:45:00Z"
+    },
+    {
+      "id": "FL1-559620",
       "competition": "Ligue 1",
       "home": "OGC Nice",
-      "away": "Paris Saint-Germain FC",
-      "date_iso": "2026-11-21T16:15:00Z"
+      "away": "ES Troyes AC",
+      "date_iso": "2026-11-28T19:45:00Z"
     },
     {
-      "id": "FL1-559621",
+      "id": "FL1-559613",
       "competition": "Ligue 1",
-      "home": "AS Monaco FC",
-      "away": "AJ Auxerre",
-      "date_iso": "2026-11-21T19:45:00Z"
+      "home": "Le Havre AC",
+      "away": "RC Strasbourg Alsace",
+      "date_iso": "2026-11-28T19:45:00Z"
     },
     {
-      "id": "FL1-559623",
+      "id": "FL1-559614",
       "competition": "Ligue 1",
-      "home": "Racing Club de Lens",
-      "away": "Toulouse FC",
-      "date_iso": "2026-11-21T19:45:00Z"
+      "home": "Paris Saint-Germain FC",
+      "away": "FC Lorient",
+      "date_iso": "2026-11-28T19:45:00Z"
     },
     {
-      "id": "FL1-559624",
+      "id": "FL1-559619",
       "competition": "Ligue 1",
-      "home": "Lille OSC",
-      "away": "Olympique Lyonnais",
-      "date_iso": "2026-11-21T19:45:00Z"
+      "home": "AJ Auxerre",
+      "away": "Olympique de Marseille",
+      "date_iso": "2026-11-29T14:00:00Z"
     },
     {
-      "id": "FL1-559627",
+      "id": "FL1-559618",
       "competition": "Ligue 1",
-      "home": "RC Strasbourg Alsace",
-      "away": "Stade Brestois 29",
-      "date_iso": "2026-11-21T19:45:00Z"
-    },
-    {
-      "id": "FL1-559625",
-      "competition": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Angers SCO",
-      "date_iso": "2026-11-22T14:00:00Z"
-    },
-    {
-      "id": "FL1-559626",
-      "competition": "Ligue 1",
-      "home": "FC Lorient",
+      "home": "Toulouse FC",
       "away": "Stade Rennais FC 1901",
-      "date_iso": "2026-11-22T16:15:00Z"
+      "date_iso": "2026-11-29T16:15:00Z"
     },
     {
-      "id": "FL1-559629",
+      "id": "FL1-559615",
       "competition": "Ligue 1",
-      "home": "Olympique de Marseille",
-      "away": "Le Mans FC",
-      "date_iso": "2026-11-22T19:45:00Z"
+      "home": "Olympique Lyonnais",
+      "away": "AS Monaco FC",
+      "date_iso": "2026-11-29T19:45:00Z"
+    },
+    {
+      "id": "CL-575395",
+      "competition": "UEFA Champions League",
+      "home": "Galatasaray SK",
+      "away": "Aston Villa FC",
+      "date_iso": "2026-11-24T17:45:00Z"
+    },
+    {
+      "id": "CL-575396",
+      "competition": "UEFA Champions League",
+      "home": "FK Bodø/Glimt",
+      "away": "LASK Linz",
+      "date_iso": "2026-11-24T17:45:00Z"
+    },
+    {
+      "id": "CL-575397",
+      "competition": "UEFA Champions League",
+      "home": "Real Madrid CF",
+      "away": "PSV",
+      "date_iso": "2026-11-24T20:00:00Z"
+    },
+    {
+      "id": "CL-575398",
+      "competition": "UEFA Champions League",
+      "home": "Manchester City FC",
+      "away": "SSC Napoli",
+      "date_iso": "2026-11-24T20:00:00Z"
+    },
+    {
+      "id": "CL-575399",
+      "competition": "UEFA Champions League",
+      "home": "Arsenal FC",
+      "away": "Borussia Dortmund",
+      "date_iso": "2026-11-24T20:00:00Z"
+    },
+    {
+      "id": "CL-575400",
+      "competition": "UEFA Champions League",
+      "home": "Feyenoord Rotterdam",
+      "away": "FC Porto",
+      "date_iso": "2026-11-24T20:00:00Z"
+    },
+    {
+      "id": "CL-575401",
+      "competition": "UEFA Champions League",
+      "home": "ŠK Slovan Bratislava",
+      "away": "Real Betis Balompié",
+      "date_iso": "2026-11-24T20:00:00Z"
+    },
+    {
+      "id": "CL-575402",
+      "competition": "UEFA Champions League",
+      "home": "RB Leipzig",
+      "away": "Racing Club de Lens",
+      "date_iso": "2026-11-24T20:00:00Z"
+    },
+    {
+      "id": "CL-575403",
+      "competition": "UEFA Champions League",
+      "home": "Como 1907",
+      "away": "PAE AEK",
+      "date_iso": "2026-11-24T20:00:00Z"
+    },
+    {
+      "id": "CL-575404",
+      "competition": "UEFA Champions League",
+      "home": "Sabah FK",
+      "away": "FC Barcelona",
+      "date_iso": "2026-11-25T17:45:00Z"
+    },
+    {
+      "id": "CL-575405",
+      "competition": "UEFA Champions League",
+      "home": "SK Slavia Praha",
+      "away": "Villarreal CF",
+      "date_iso": "2026-11-25T17:45:00Z"
+    },
+    {
+      "id": "CL-575406",
+      "competition": "UEFA Champions League",
+      "home": "FC Internazionale Milano",
+      "away": "VfB Stuttgart",
+      "date_iso": "2026-11-25T20:00:00Z"
+    },
+    {
+      "id": "CL-575407",
+      "competition": "UEFA Champions League",
+      "home": "Club Atlético de Madrid",
+      "away": "Viking FK",
+      "date_iso": "2026-11-25T20:00:00Z"
+    },
+    {
+      "id": "CL-575408",
+      "competition": "UEFA Champions League",
+      "home": "Paris Saint-Germain FC",
+      "away": "AS Roma",
+      "date_iso": "2026-11-25T20:00:00Z"
+    },
+    {
+      "id": "CL-575409",
+      "competition": "UEFA Champions League",
+      "home": "Club Brugge KV",
+      "away": "Liverpool FC",
+      "date_iso": "2026-11-25T20:00:00Z"
+    },
+    {
+      "id": "CL-575410",
+      "competition": "UEFA Champions League",
+      "home": "Lille OSC",
+      "away": "FC Bayern München",
+      "date_iso": "2026-11-25T20:00:00Z"
+    },
+    {
+      "id": "CL-575411",
+      "competition": "UEFA Champions League",
+      "home": "Sporting Clube de Portugal",
+      "away": "Manchester United FC",
+      "date_iso": "2026-11-25T20:00:00Z"
+    },
+    {
+      "id": "CL-575412",
+      "competition": "UEFA Champions League",
+      "home": "FK Shakhtar Donetsk",
+      "away": "Fenerbahçe SK",
+      "date_iso": "2026-11-25T20:00:00Z"
     }
   ]
 }
